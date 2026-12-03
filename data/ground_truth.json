@@ -1,0 +1,14 @@
+{
+  "planted": [
+    { "id": "P1", "key": "MISSING_PUNCH|E02|2026-11-04", "mustMention": ["Bilal Ahmed", "2026-11-04", "09:02", "no clock-out"] },
+    { "id": "P2", "key": "LONG_SHIFT|E03|2026-11-12", "mustMention": ["Sana Malik", "2026-11-12", "13.8"] },
+    { "id": "P3", "key": "LEAVE_WORK_CONFLICT|E06|2026-11-17", "mustMention": ["Omar Farooq", "2026-11-17", "ANNUAL"] },
+    { "id": "P4", "key": "UNEXPLAINED_ABSENCE|E07|2026-11-19", "mustMention": ["Zainab Raza", "2026-11-19"] },
+    { "id": "P5", "key": "DUPLICATE_ENTRY|E01|2026-11-06", "mustMention": ["Ayesha Khan", "2026-11-06", "2 rows"] },
+    { "id": "P6", "key": "WEEKLY_HOURS_HIGH|E10|2026-11-23", "mustMention": ["Farhan Ali", "2026-11-23", "55"] },
+    { "id": "P7", "key": "REPEATED_LATE|E04|", "mustMention": ["Usman Tariq", "4 days"] },
+    { "id": "P8", "key": "SICK_NEXT_TO_WEEKEND|E05|", "mustMention": ["Hira Siddiqui", "3 sick days"] },
+    { "id": "P9", "key": "IMPOSSIBLE_TIMES|E09|2026-11-24", "mustMention": ["Nadia Hussain", "2026-11-24", "15:30", "07:00"] },
+    { "id": "P10", "key": "HOURS_DRIFT|E11|", "stretch": true, "mustMention": ["Mariam Javed"] }
+  ]
+}
